@@ -11,14 +11,14 @@
 ### Latest LinkedIn Posts
 <!-- BEGIN LINKEDIN-CARDS -->
 <p align="center">
-  <a href="https://www.linkedin.com/posts/pgdiazz_i-spent-part-of-2026-wondering-if-i-was-good-activity-7544382838184275969-YRtq?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAHLxWowBTHCFwrDG0yXnSPPrm_ICYj3Qjo4">
+  <a href="https://www.linkedin.com/posts/pgdiazz_i-spent-part-of-2026-wondering-if-i-was-good-activity-7544382838184275969-YRtq?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAHL2HUcBOv9v-Omjzh08xGrWUoChphUD1qw">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://github.com/paolagdiazz/paolagdiazz/blob/main/cards/1798721036478-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="https://github.com/paolagdiazz/paolagdiazz/blob/main/cards/1798721036478-light.svg">
       <img alt="LinkedIn Card 1" src="https://github.com/paolagdiazz/paolagdiazz/blob/main/cards/1798721036478-light.svg" width="320px">
     </picture>
   </a>
-  <a href="https://www.linkedin.com/posts/pgdiazz_some-news-i-didnt-see-coming-ive-been-activity-7538608049729675264-KOY7?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAHLxWowBTHCFwrDG0yXnSPPrm_ICYj3Qjo4">
+  <a href="https://www.linkedin.com/posts/pgdiazz_some-news-i-didnt-see-coming-ive-been-activity-7538608049729675264-KOY7?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAHL2HUcBOv9v-Omjzh08xGrWUoChphUD1qw">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://github.com/paolagdiazz/paolagdiazz/blob/main/cards/1797344219620-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="https://github.com/paolagdiazz/paolagdiazz/blob/main/cards/1797344219620-light.svg">
